@@ -49,10 +49,6 @@ public class HibernateConfig {
         dataSource.setUsername(databaseUsername);
         dataSource.setPassword(databasePassword);
 
-        dataSource.setInitialSize(2);
-        dataSource.setMinIdle();
-        dataSource.setMaxIdle();
-        dataSource.setMaxTotal(12);
         return dataSource;
     }
 
