@@ -18,7 +18,7 @@ public class RecordDao {
 
     @Transactional
     public List<Record> findAllRecords() {
-        Query query = entityManager.createQuery("SELECT r FROM Record r");
+        Query query = entityManager.createQuery("SELECT r FROM Record r ORDER BY r.id ASC");
         List<Record> records = query.getResultList();
 
         return records;
@@ -38,6 +38,7 @@ public class RecordDao {
     @Transactional
     public void saveRecord(Record record) {
         entityManager.persist(record);
+
     }
 
     @Transactional

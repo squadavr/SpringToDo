@@ -15,6 +15,7 @@
         <postgresql.version>42.7.14</postgresql.version>
         <hibernate.version>6.5.2.Final</hibernate.version>
         <jakarta.version>3.1.0</jakarta.version>
+        <dbcp.version>2.9.0</dbcp.version>
     </properties>
 
     <dependencies>
@@ -72,6 +73,13 @@
             <version>${jakarta.version}</version>
             <scope>compile</scope>
         </dependency>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-dbcp2</artifactId>
+            <version>${dbcp.version}</version>
+            <scope>compile</scope>
+        </dependency>
+
     </dependencies>
 
     <build>
